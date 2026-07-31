@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚗 Alcohol Detection for Vehicle Controlling System
 
 An **Arduino UNO-based Embedded System** that detects alcohol using an **MQ-3 Alcohol Sensor** and automatically blocks the vehicle engine through a relay. The system enhances road safety by preventing vehicle operation when alcohol is detected. A **16×2 I2C LCD** displays the alcohol level and system status, while an LED and buzzer provide visual and audible alerts.
@@ -179,3 +180,7 @@ LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME
 ## 📄 License
 
 This project is developed for educational and academic purposes.
+=======
+# Alcohol-Detection-For-Vehicle-Controlling-System
+An Arduino UNO-based embedded system that detects alcohol using an MQ-3 sensor and automatically blocks the vehicle engine through a relay while providing LCD status updates, LED indication, and buzzer alerts to improve road safety
+>>>>>>> 78371b6c284648580a3d625cf195d1f80f2771e4
