@@ -205,13 +205,29 @@ Then display them:
 
 ---
 
-## 📄 License
 
-This project is created for educational and learning purposes. Feel free to use and modify it with proper attribution.
+# ⭐ Support
+
+If you found this project helpful, please consider:
+
+- ⭐ Starring this repository.
+- 🍴 Forking the repository.
+- 💡 Suggesting improvements by creating an issue.
 
 ---
 
-## ⭐ Support
+## 🙏 Acknowledgements
 
-If you found this project helpful, please give it a ⭐ on GitHub.
+Special thanks to:
+
+- Arduino Community
+- Open Source Contributors
+- GitHub
+- Faculty Members and Mentors
+
+---
+
+### 🚀 Thank You for Visiting this Repository!
+
+If you found this project useful, don't forget to ⭐ Star the repository
 
